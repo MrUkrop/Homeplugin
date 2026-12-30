@@ -1,0 +1,54 @@
+name: HomesWarps
+version: 1.0.0
+main: com.example.homeswarps.HomesWarps
+api-version: "1.21"
+author: YourName
+description: Homes and warps plugin with rank limits on sethome
+
+commands:
+  sethome:
+    description: Установить точку дома
+    usage: /sethome <имя>
+  delhome:
+    description: Удалить точку дома
+    usage: /delhome <имя>
+  home:
+    description: Телепорт к дому
+    usage: /home <имя>
+  setwarp:
+    description: Установить варп (только OP)
+    usage: /setwarp <имя>
+    permission: homeswarps.admin
+  delwarp:
+    description: Удалить варп (только OP)
+    usage: /delwarp <имя>
+    permission: homeswarps.admin
+  warp:
+    description: Телепорт к варпу
+    usage: /warp <имя>
+
+permissions:
+  homeswarps.admin:
+    description: Доступ к управлению варпами
+    default: op
+  homeswarps.limit.1:
+    description: Лимит домов — 1 (игрок)
+    default: true
+  homeswarps.limit.2:
+    description: Лимит домов — 2 (элита)
+    default: false
+  homeswarps.limit.3:
+    description: Лимит домов — 3 (кронос)
+    default: false
+  homeswarps.limit.4:
+    description: Лимит домов — 4 (владыка)
+    default: false
+  homeswarps.limit.5:
+    description: Лимит домов — 5 (санта)
+    default: false
+  homeswarps.limit.6:
+    description: Лимит домов — 6 (дадмин)
+    default: false
+  homeswarps.limit.unlimited:
+    description: Без лимита домов (владелец / OP)
+    default: op
