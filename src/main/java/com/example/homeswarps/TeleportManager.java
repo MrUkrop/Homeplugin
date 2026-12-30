@@ -60,7 +60,7 @@ public class TeleportManager {
             @Override
             public void run() {
                 if (!player.isOnline()) {
-                    cancel(uuid, player, false);
+                    TeleportManager.this.cancel(uuid, player, false);
                     return;
                 }
 
@@ -77,7 +77,7 @@ public class TeleportManager {
                 player.sendActionBar(Component.text(text).color(NamedTextColor.GOLD));
 
                 if (progress <= 0.0) {
-                    cancel(uuid, player, false);
+                    TeleportManager.this.cancel(uuid, player, false);
                     player.teleport(target);
                     player.sendMessage(Component.text("Телепорт к " + label + " выполнен!")
                             .color(NamedTextColor.GREEN));
